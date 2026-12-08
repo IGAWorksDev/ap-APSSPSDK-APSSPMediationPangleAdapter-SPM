@@ -56,7 +56,7 @@ SPM 태그        : 802010000.0.0
 
 AdsGlobalPackage `8.4.0-release.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -73,7 +73,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.4.0-release.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -90,7 +90,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.4.0-release.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -107,7 +107,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.4.0-release.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -124,7 +124,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.4.0-release.5` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -141,7 +141,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.3.1-release.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -158,7 +158,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.3.1-release.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -175,7 +175,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.3.0-release.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -192,7 +192,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.3.0-release.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -209,7 +209,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.3.0-release.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -226,7 +226,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.3.0-release.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -243,7 +243,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.2.1-release.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -260,7 +260,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.2.1-release.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -277,7 +277,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.2.1-release.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -302,7 +302,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.2.0-release.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -327,7 +327,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.2.0-release.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -352,7 +352,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.2.0-release.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -377,7 +377,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.1.1-release.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -402,7 +402,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.1.1-release.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -427,7 +427,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.1.1-release.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -452,7 +452,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.1.1-release.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -477,7 +477,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.1.0-release.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -502,7 +502,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `8.1.0-release.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -527,7 +527,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `7.9.1-release.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -552,7 +552,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `7.9.0-release.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -577,7 +577,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `7.9.0-release.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -602,7 +602,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `7.8.5-release.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -627,7 +627,7 @@ APSSPSDK `3.4.0` 이상
 
 AdsGlobalPackage `7.6.0-release.6` 대응 · 5자리 버전 체계 적용
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
